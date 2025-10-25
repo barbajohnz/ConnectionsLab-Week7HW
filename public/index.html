@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mood Journal</title>
+</head>
+<body>
+  <h1>Interactive Mood Journal</h1>
+  <p>Track your daily moods and reflections</p>
+
+  <!-- Form to submit mood -->
+  <h2>Add Your Mood</h2>
+  <form id="moodForm">
+    <label>How are you feeling?</label><br>
+    <input type="text" id="mood" placeholder="e.g., happy, sad, excited" required><br><br>
+    
+    <label>Add a note (optional):</label><br>
+    <textarea id="note" placeholder="What's on your mind?"></textarea><br><br>
+    
+    <button type="submit">Submit Mood</button>
+  </form>
+
+  <div id="message"></div>
+
+  <!-- Display stored moods -->
+  <h2>Your Mood History</h2>
+  <button id="loadMoods">Load My Moods</button>
+  <div id="moodList"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
